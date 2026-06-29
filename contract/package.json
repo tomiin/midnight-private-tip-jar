@@ -18,7 +18,7 @@
     "compact": "compact compile +0.31.0 src/bboard.compact ./src/managed/bboard",
     "lint": "eslint src",
     "prepack": "npm build",
-    "test": "vitest",
+    "test": "vitest run",
     "typecheck": "tsc -p tsconfig.json --noEmit"
   },
   "devDependencies": {
